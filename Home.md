@@ -1,4 +1,4 @@
-Welcome to the asta-autodiscovery wiki! One off docs may appear here. Most maintained documentation is part of the code repo and published to https://allenai.github.io/asta-autodiscovery/
+Welcome to the asta-autodiscovery wiki! One off docs may appear here. Maintained documentation is part of the code repo and published to https://allenai.github.io/asta-autodiscovery/
 
 ## Pages
 
